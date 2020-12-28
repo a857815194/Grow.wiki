@@ -1,0 +1,1 @@
+https://github.com/insideria/thanos-client/archive/master.zip
